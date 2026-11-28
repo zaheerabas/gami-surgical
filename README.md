@@ -1,8 +1,8 @@
 # Gami Surgical WordPress theme
 
-[![Live](https://img.shields.io/badge/Live-gamisurgical.com-1F6FEB?style=flat-square&logo=googlechrome&logoColor=white)](https://gamisurgical.com) ![Type](https://img.shields.io/badge/Client%20project-555?style=flat-square) [![Built by](https://img.shields.io/badge/Built%20by-Zaheer%20Abbas-0A66C2?style=flat-square&logo=github&logoColor=white)](https://github.com/zaheerabas) [![Latest release](https://img.shields.io/github/v/release/zaheerabas/gami-surgical?style=flat-square)](https://github.com/zaheerabas/gami-surgical/releases/latest)
+[![Live](https://img.shields.io/badge/Live-gamisurgical.us-1F6FEB?style=flat-square&logo=googlechrome&logoColor=white)](https://gamisurgical.us) ![Type](https://img.shields.io/badge/Client%20project-555?style=flat-square) [![Built by](https://img.shields.io/badge/Built%20by-Zaheer%20Abbas-0A66C2?style=flat-square&logo=github&logoColor=white)](https://github.com/zaheerabas) [![Latest release](https://img.shields.io/github/v/release/zaheerabas/gami-surgical?style=flat-square)](https://github.com/zaheerabas/gami-surgical/releases/latest)
 
-Custom WordPress theme for [Gami Surgical](https://gamisurgical.com), a manufacturer of surgical, dental and beauty instruments shipped worldwide. Client project, developed by [Zaheer Abbas](https://github.com/zaheerabas).
+Custom WordPress theme for [Gami Surgical](https://gamisurgical.us), a manufacturer of surgical, dental and beauty instruments shipped worldwide. Client project, developed by [Zaheer Abbas](https://github.com/zaheerabas).
 
 ## Features
 
@@ -60,4 +60,4 @@ The repo is set by `GAMI_GITHUB_REPO` in `inc/github-updater.php`.
 
 ---
 
-**Live:** [gamisurgical.com](https://gamisurgical.com) · Developed by [Zaheer Abbas](https://github.com/zaheerabas) for Gami Surgical · [LinkedIn](https://www.linkedin.com/in/iamzaheerabbas)
+**Live:** [gamisurgical.us](https://gamisurgical.us) · Developed by [Zaheer Abbas](https://github.com/zaheerabas) for Gami Surgical · [LinkedIn](https://www.linkedin.com/in/iamzaheerabbas)
