@@ -1,5 +1,25 @@
 # Gami Surgical WordPress theme
 
+[![Live](https://img.shields.io/badge/Live-gamisurgical.com-1F6FEB?style=flat-square&logo=googlechrome&logoColor=white)](https://gamisurgical.com) ![Type](https://img.shields.io/badge/Client%20project-555?style=flat-square) [![Built by](https://img.shields.io/badge/Built%20by-Zaheer%20Abbas-0A66C2?style=flat-square&logo=github&logoColor=white)](https://github.com/zaheerabas) [![Latest release](https://img.shields.io/github/v/release/zaheerabas/gami-surgical?style=flat-square)](https://github.com/zaheerabas/gami-surgical/releases/latest)
+
+Custom WordPress theme for [Gami Surgical](https://gamisurgical.com), a manufacturer of surgical, dental and beauty instruments shipped worldwide. Client project, developed by [Zaheer Abbas](https://github.com/zaheerabas).
+
+## Features
+
+- **WooCommerce catalogue**: online orders, quote requests, or both.
+- **Product specification fields** and instrument categories with dedicated archive and single templates.
+- **Elementor Theme Builder** locations and widgets.
+- **Yoast SEO** breadcrumbs and schema.
+- **Built-in blog / article system.**
+- **One-click updates** from GitHub Releases (see below).
+
+## Install
+
+1. Download `gami-surgical.zip` from the [latest release](https://github.com/zaheerabas/gami-surgical/releases/latest).
+2. WordPress → Appearance → Themes → **Add New** → **Upload Theme**, then activate.
+3. Requires WordPress 6.2+ and PHP 7.4+.
+
+
 ## One-click updates from GitHub Releases
 
 Every site running this theme checks the latest release of
@@ -37,3 +57,7 @@ The repo is set by `GAMI_GITHUB_REPO` in `inc/github-updater.php`.
   category, tags, excerpt, Yoast fields, image alt text). See
   `articles/README.txt` for publishing steps. Each release carries them as
   `gami-surgical-articles.zip`.
+
+---
+
+**Live:** [gamisurgical.com](https://gamisurgical.com) · Developed by [Zaheer Abbas](https://github.com/zaheerabas) for Gami Surgical · [LinkedIn](https://www.linkedin.com/in/iamzaheerabbas)
